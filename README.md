@@ -9,4 +9,7 @@ connected by a Service Bus queue with retries and a DLQ.
 - Auth: managed identities, no connection strings
 - Monitoring: App Insights + alert on dead-lettered messages
 
+
+Deployed, order processed, bad order dead-lettered after 3 tries (MaxDeliveryCountExceeded:3). Alert email delayed: detection time = metric delay + 5-min evaluation.
+
 Status: work in progress. Deploy steps, SLO, runbook and drift write-ups coming.
